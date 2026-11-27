@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#33261D"/>
+      <stop offset="100%" stop-color="#1A1410"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6CE6E"/>
+      <stop offset="55%" stop-color="#D99B26"/>
+      <stop offset="100%" stop-color="#9B6712"/>
+    </linearGradient>
+    <linearGradient id="walnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A442C"/>
+      <stop offset="100%" stop-color="#3B2315"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#D99B26" stroke-opacity="0.22" stroke-width="3"/>
+  <!-- Stem & Finial -->
+  <rect x="236" y="88" width="40" height="72" rx="12" fill="url(#gold)"/>
+  <circle cx="256" cy="86" r="24" fill="url(#gold)"/>
+  <!-- Crown Collar -->
+  <rect x="194" y="152" width="124" height="22" rx="8" fill="url(#gold)"/>
+  <!-- Dreidel Body -->
+  <rect x="148" y="172" width="216" height="170" rx="22" fill="url(#walnut)" stroke="url(#gold)" stroke-width="8"/>
+  <!-- Inlaid Plaque -->
+  <rect x="174" y="196" width="164" height="122" rx="14" fill="#211610" stroke="#D99B26" stroke-opacity="0.5" stroke-width="3"/>
+  <!-- Stylized Gimel -->
+  <path d="M234 218 H282 V296 M282 252 L226 296" fill="none" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tapered Base & Tip -->
+  <polygon points="154,342 358,342 272,418 240,418" fill="url(#walnut)" stroke="url(#gold)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M240 416 L256 446 L272 416 Z" fill="url(#gold)"/>
+</svg>

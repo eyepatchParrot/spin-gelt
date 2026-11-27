@@ -1,0 +1,6 @@
+{
+  "name": "Spin & Gelt",
+  "description": "Serverless P2P multiplayer 3D Dreidel PWA with two-way QR pairing, geometry-driven rigid-body physics, and realistic wood acoustics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
